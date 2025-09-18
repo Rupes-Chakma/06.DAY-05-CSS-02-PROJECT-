@@ -1,0 +1,850 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 1139px;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+:root {
+    --font-family: "Inter", sans-serif;
+    --second-family: "Montserrat", sans-serif;
+    --neutral-white: #fff;
+    --neutral-silver: #f5f7fa;
+    --neutral-grey-blue: #abbed1;
+    --neutral-l-grey: #89939e;
+    --neutral-grey: #717171;
+    --neutral-d-grey: #4d4d4d;
+    --neutral-black: #263238;
+    --neutral-white-stroke: #abbed1;
+    --brand-info: #2194f3;
+    --brand-secondary: #263238;
+    --brand-primary: #4caf4f;
+    --shade-s1: #43a046;
+    --shade-s2: #388e3b;
+    --shade-s3: #237d31;
+    --shade-s4: #1b5e1f;
+    --shade-s5: #103e13;
+    --tint-t1: #66bb69;
+    --tint-t2: #81c784;
+    --tint-t3: #a5d6a7;
+    --tint-t4: #c8e6c9;
+    --tint-t5: #e8f5e9;
+    --action-success: #2e7d31;
+    --action-error: #e53835;
+    --action-warning: #fbc02d;
+
+}
+
+body {
+    font-family: var(--font-family);
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #F5F7FA;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+nav .row {
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul .active {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #18191f;
+}
+
+nav ul a {
+    padding: 30px 25px;
+    display: inline-block;
+    color: var(--primary-color);
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #18191f;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #4CAF4F;
+    left: 0;
+    bottom: 0;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.5s all;
+}
+
+nav ul li a:hover::after {
+    visibility: visible;
+    opacity: 1;
+    width: 100%;
+}
+
+nav .login {
+
+    /* background-color: #4CAF4F; */
+
+}
+
+nav .login a {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 143%;
+    text-align: center;
+    color: var(--brand-primary);
+    padding: 10px 20px;
+}
+
+nav .login a:last-child {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 143%;
+    text-align: center;
+    color: var(--neutral-white);
+    padding: 10px 20px;
+    background-color: #4CAF4F;
+    border-radius: 6px;
+    display: inline-block;
+    margin-left: 14px;
+}
+
+nav .login a:last-child:hover {
+    background-color: transparent;
+    color: #4CAF4F;
+    outline: 1px solid #4CAF4F;
+
+
+}
+
+nav .login a:first-child:hover {
+
+    color: white;
+    background-color: #4CAF4F;
+    border-radius: 6px;
+    /* padding: 10px 20px; */
+
+}
+
+nav .mobile_menu {
+
+    display: none;
+}
+
+/* NAVIGATION  END*/
+
+/* BANER SECTION  */
+
+
+#banner .row .baner_L {
+
+    width: 60%;
+}
+
+/* #banner .row .baner_R {
+    width: 40%;
+} */
+
+#banner h2 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 119%;
+    color: var(--neutral-d-grey);
+
+}
+
+#banner h2 span {
+    color: #4CAF4F;
+}
+
+#banner p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--neutral-grey);
+    margin-top: 16px;
+
+}
+
+#banner a {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--neutral-white);
+    background-color: #4CAF4F;
+    border-radius: 4px;
+    padding: 14px 32px;
+    width: 128px;
+    height: 52px;
+    display: inline-block;
+    margin-top: 35px;
+
+}
+
+#banner a:hover {
+    background-color: transparent;
+    outline: 1px solid #4caf4f;
+    color: #4caf4f;
+
+}
+
+#banner .row {
+    padding: 96px 0px;
+    align-items: center;
+    /* background-color: red; */
+}
+
+#banner .dots span {
+    width: 10px;
+    height: 10px;
+    background-color: #4caf4f;
+    display: inline-block;
+    border-radius: 50%;
+    opacity: 0.5;
+    margin: 0 4px;
+}
+
+#banner .dots {
+    text-align: center;
+
+}
+
+#banner .dots .active {
+    background-color: #4CAF4F;
+    opacity: 1;
+}
+
+/* BANER SECTION END */
+/* CLIENTS SECTION */
+#clients {
+    padding: 30px 0;
+}
+
+#clients h2 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 122%;
+    text-align: center;
+    color: var(--neutral-d-grey);
+}
+
+#clients p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--neutral-grey);
+}
+
+#clients .parents_card {
+    margin-top: 30px;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+#clients .card img {
+    width: 70%;
+    margin: 10px;
+    text-align: center;
+}
+
+#clients .card img:hover {
+    background-color: #ff0000;
+
+}
+
+/* CLIENTS SECTION END */
+
+/* Community  */
+#Community h3 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 129%;
+    text-align: center;
+    color: var(--neutral-d-grey);
+}
+
+
+#Community p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+}
+
+#Community .parent {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    width: 29%;
+    margin: 20px;
+    text-align: center;
+    padding: 24px 16px;
+    position: relative;
+    border-radius: 5px;
+
+}
+
+#Community .parent::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    /* background-color: #4CAF4F; */
+    left: 0;
+    top: 0;
+    border: 1px solid #4CAF4F;
+    /* border-radius: 0 0px 50px 0; */
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+#Community .main_contains .parent:hover::before {
+
+    visibility: visible;
+    opacity: 1;
+}
+
+#Community .parent h4 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 129%;
+    text-align: center;
+    color: var(--neutral-d-grey);
+}
+
+#Community .parent p {
+
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    text-align: center;
+    color: var(--neutral-grey);
+}
+
+/* Community End */
+/* Unlock  */
+
+#unlock .row {
+    justify-content: space-between;
+    align-items: center;
+}
+
+#unlock .row div:first-child img {
+    width: 100%;
+}
+
+#unlock .row div:first-child {
+
+    width: 30%;
+}
+
+#unlock .row div:last-child {
+
+    width: 60%;
+
+}
+
+#unlock .row div:last-child h4 {
+
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 122%;
+    color: var(--neutral-d-grey);
+}
+
+#unlock .row div:last-child p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    color: var(--neutral-grey);
+    margin: 16px 0px 32px 0px;
+}
+
+#unlock .row div:last-child a {
+
+    border-radius: 4px;
+    padding: 14px 32px;
+    width: 151px;
+    height: 52px;
+    background-color: #43a046;
+    color: #fff;
+    justify-content: center;
+}
+
+#unlock .row div:last-child a:hover {
+
+    background-color: transparent;
+    color: #4CAF4F;
+    outline: 1px solid #4CAF4F;
+}
+
+/* Unlock End */
+
+
+
+/* ---------------
+  Achievements  */
+
+#Achievements {
+    background-color: #F5F7FA;
+    padding: 40px;
+    margin-bottom: 48px;
+
+}
+
+#Achievements .main_row {
+    justify-content: space-between;
+
+}
+
+#Achievements .heding {
+    width: 40%;
+}
+
+#Achievements .heding h4 {
+
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 122%;
+    color: var(--neutral-d-grey);
+}
+
+#Achievements .heding p {
+
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #18191f;
+    margin-top: 8px;
+}
+
+#Achievements .heding span {
+
+    color: #4CAF4F;
+}
+
+
+#Achievements .counts {
+    width: 40%;
+}
+
+#Achievements .amount {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 129%;
+    color: var(--neutral-d-grey);
+}
+
+#Achievements .member {
+
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--neutral-grey);
+}
+
+#Achievements .row {
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+#Achievements .row .amount_space {
+    padding: 16px;
+}
+
+#Achievements .row:first-child {
+    margin: 15px 0px;
+}
+
+/* ----------------
+   Achievements End */
+
+/* ----------------
+      CUSTOMER */
+#customers {
+    margin-top: 48px;
+    background-color: #F5F7FA;
+    padding: 32px 0px;
+}
+
+#customers .main_customer {
+    justify-content: center;
+}
+
+#customers .images_content {
+
+    width: 30%;
+    margin-right: 78px;
+}
+
+#customers .images_content img {
+
+    width: 100%;
+    justify-content: center;
+}
+
+#customers .text_contains {
+
+    width: 60%;
+    justify-content: center;
+
+}
+
+#customers .text_contains p {
+
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--neutral-grey);
+    margin-bottom: 16px;
+}
+
+#customers .text_contains h4 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: var(--brand-primary);
+    margin: 0px 0px 8px 0px;
+
+
+}
+
+#customers .text_contains .british {
+    margin-bottom: 32px;
+}
+
+#customers .text_contains .row {
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+#customers .text_contains .row a {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: var(--brand-primary);
+}
+
+#customers .text_contains .row img {
+    padding-left: 8px;
+}
+
+/* ----------------
+   CUSTOMER End */
+
+/* ----------------
+   MARKETING*/
+#marketing {
+    padding: 48px;
+    margin-bottom: 48px;
+}
+
+#marketing .heding h3 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 122%;
+    text-align: center;
+    color: var(--neutral-d-grey);
+
+}
+
+#marketing .heding p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--neutral-grey);
+}
+
+#marketing .img_content img {
+    display: block;
+    width: 100%;
+}
+
+#marketing .img_content {
+
+    width: calc(33.33% - 48px);
+    position: relative;
+    text-align: center;
+    margin: 24px;
+
+}
+
+#marketing .row .text_box {
+    margin: 0px 26px;
+    position: absolute;
+    box-shadow: 0 8px 16px 0 rgba(171, 190, 209, 0.4);
+    background: var(--neutral-silver);
+    bottom: -24%;
+    padding: 16px;
+    border-radius: 5px;
+}
+
+
+
+#marketing .row .text_box h5 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    text-align: center;
+    color: var(--neutral-grey);
+
+
+}
+
+
+#marketing .text_box a {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: var(--brand-primary);
+}
+
+/* ----------------
+    MARKETING End */
+
+/* ----------------
+    FOOTER STAR */
+#footer {
+    padding: 32px;
+    background-color: #F5F7FA;
+}
+
+#footer .heding {
+    justify-content: center;
+}
+
+#footer .heding h3 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 119%;
+    text-align: center;
+    color: var(--neutral-black);
+
+
+}
+
+#footer .heding a {
+
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--neutral-white);
+    background-color: #4CAF4F;
+    border-radius: 4px;
+    padding: 14px 32px;
+    width: 178px;
+    height: 52px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 32px;
+
+}
+
+#footer .heding a:hover {
+
+    background-color: transparent;
+    color: #4CAF4F;
+    outline: 1px solid #4CAF4F;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#footer_2 {
+    padding: 64px;
+    background-color: #263238;
+}
+
+#footer_2 .row {
+    justify-content: space-between;
+
+    /* width: 30%; */
+}
+
+#footer_2 .Social h4 {
+
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: var(--neutral-white);
+    margin-bottom: 24px;
+}
+
+#footer_2 .Social a {
+
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    color: var(--neutral-silver);
+    margin-bottom: 12px;
+    /* background-color: rebeccapurple; */
+    display: block;
+}
+
+#footer_2 .company_info .row a {
+    display: inline-block;
+    /* background-color: #4CAF4F; */
+    /* border-radius: 40%;
+     width: 30px;
+     height: 28px; */
+
+}
+
+#footer_2 .company_info img {
+    margin-bottom: 40px;
+
+}
+
+#footer_2 .company_info p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    color: var(--neutral-silver);
+    margin-bottom: 8px;
+}
+
+/* #footer_2 .company_info .row span{
+    width: 30px;
+    height: 30px;
+    background-color: #a0a0a0;
+    border-radius: 50%;
+    position: absolute;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+} */
+#footer_2 .company_info .row {
+    justify-content: space-between;
+    margin-top: 40px;
+    align-items: center;
+
+}
+
+#footer_2 .send_parent h4 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: var(--neutral-white);
+    margin-bottom: 24px;
+}
+
+#footer_2 .send_parent form {
+
+    position: relative;
+}
+
+#footer_2 .send_parent form input {
+    background-color: #515B60;
+    border: none;
+    outline: none;
+    padding: 9px 50px 9px 5px;
+    border-radius: 5px;
+}
+
+#footer_2 .send_parent form ::placeholder {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    color: #d9dbe1;
+}
+
+#footer_2 .send_parent span {
+    margin: 8px -30px;
+    position: absolute;
+
+}
+
+
+
+
+
+
+
+/* ----------------
+    FOOTER End */

@@ -1,0 +1,226 @@
+ @media(max-width: 768px) {
+     .container {
+         max-width: 100%;
+     }
+
+     nav {
+         padding: 20px 15px;
+     }
+
+     nav .menu {
+         display: none;
+     }
+
+     nav .login {
+         display: none;
+     }
+
+     nav .mobile_menu {
+         display: block;
+     }
+
+     /* banner section */
+     #banner .row {
+         padding: 60px 20px;
+         align-items: center;
+         display: block;
+     }
+
+     #banner .row h2 {
+         font-size: 30px;
+         /* text-align: left; */
+     }
+
+     #banner .row .baner_R {
+         width: 100%;
+         text-align: center;
+         margin-top: 30px;
+     }
+
+     #banner .row .baner_L {
+         width: 100%;
+
+     }
+
+     /* banner section end*/
+
+     /* clients section */
+     #clients .card {
+         flex-basis: 30%;
+         text-align: center;
+     }
+
+     #clients .card img {
+         width: 50%;
+         margin: 20px;
+     }
+
+     /* clients section end */
+
+     /* Community */
+     #Community h3 {
+
+         font-size: 25px;
+     }
+
+     #Community .parent h4 {
+
+         font-size: 20px;
+     }
+
+     #Community .parent {
+
+         width: 100%;
+     }
+
+     /* Community End */
+
+
+     /* Unlock */
+     #unlock .row div:first-child {
+
+         width: 100%;
+         align-items: center;
+         padding: 20px;
+     }
+
+     #unlock .row div:last-child {
+
+         align-items: center;
+         width: 100%;
+         justify-content: center;
+         padding: 20px;
+     }
+
+     #unlock .row div:last-child h4 {
+         font-size: 28px;
+     }
+
+     /* Unlock End */
+
+     /* ---------------
+           Achievements  */
+     #Achievements .heding {
+         width: 100%;
+         padding: 0px;
+         text-align: center;
+
+     }
+
+     #Achievements .heding h4 {
+         font-size: 30px;
+     }
+
+     #Achievements .counts {
+         width: 100%;
+     }
+
+     #Achievements .counts .row .row {
+         width: 100%;
+         justify-content: center;
+         /* background-color: red; */
+
+     }
+
+     /* ---------------
+         Achievements End */
+
+     /* ---------------
+         CUSTOMER  */
+     #customers .images_content {
+
+         width: 100%;
+         margin: 0px;
+     }
+
+     #customers .text_contains {
+
+         width: 100%;
+         padding: 20px;
+     }
+
+     /* ---------------
+       CUSTOMER End */
+
+     /* ----------------
+      MARKETING  */
+
+     #marketing .heding {
+
+         margin-bottom: 10px;
+     }
+
+     #marketing .img_content {
+         width: 100%;
+         margin: 0px;
+         margin-bottom: 10px;
+         box-shadow: 0 8px 16px 0 rgba(171, 190, 209, 0.4);
+     }
+
+     #marketing .row .text_box {
+         margin: 0px 20px;
+         position: absolute;
+         background: var(--neutral-silver);
+         bottom: 10%;
+         padding: 10px;
+         border-radius: 5px;
+         opacity: 90%;
+     }
+
+     #marketing .row .text_box h5 {
+         font-family: var(--font-family);
+         font-weight: 400;
+         font-size: 18px;
+         line-height: 120%;
+         text-align: center;
+         color: var(--neutral-grey);
+     }
+
+     /* ----------------
+    MARKETING End */
+
+     /* ------------------
+   FOOTER STAR */
+
+
+#footer .heding h3 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 34px;
+    line-height: 119%;
+    text-align: center;
+    color: var(--neutral-black);
+
+
+}
+
+
+
+     #footer_2 .company_info {
+         width: 100%;
+         margin-bottom: 30px;
+         justify-content: center;
+         align-items: center;
+         text-align: center;
+
+     }
+
+     #footer_2 .Social {
+
+         /* justify-content: center; */
+         width: 50%;
+         /* text-align: center; */
+         /* align-items: center; */
+     }
+
+     #footer_2 .send_parent {
+         width: 100%;
+         margin-top: 30px;
+         justify-content: center;
+         align-items: center;
+         text-align: center;
+
+     }
+
+     /* ------------------
+      FOOTER END */
